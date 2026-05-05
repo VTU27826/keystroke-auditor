@@ -1,0 +1,16 @@
+{
+    "api_base_url": "http://localhost:5000",
+    "api_key": "ka_371ad96b4b71004fab8d9bde34a2e399e058ea6c710ac7fa1444a7f936236689",
+    "org_slug": "default-organization",
+    "owner_email": "vtech7897@gmail.com",
+    "hostname": "sai",
+    "batch_size": 50,
+    "flush_interval_seconds": 10,
+    "idle_timeout_minutes": 30,
+    "email_fallback": true,
+    "smtp_server": "smtp.sendgrid.net",
+    "smtp_port": 587,
+    "smtp_user": "apikey",
+    "smtp_pass": "your-sendgrid-api-key",
+    "sender_email": "agent@keystrokeauditor.com"
+}

@@ -1,0 +1,10 @@
+requests==2.32.3# Windows (uncomment for Windows agent)
+# pyWinhook==1.6.2
+# pywin32==308
+
+# macOS (uncomment for macOS agent)
+# pyobjc-framework-Quartz==11.0
+# pyobjc-framework-AppKit==11.0
+
+# Linux (uncomment for Linux agent)
+# python-xlib==0.33
